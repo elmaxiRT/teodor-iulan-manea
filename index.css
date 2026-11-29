@@ -1,0 +1,803 @@
+@font-face {
+  font-family: 'Aileron';
+  src: url('/media/Aileron.woff') format('woff');
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  src: url('/media/Montserrat.woff') format('woff');
+  font-weight: bold;
+  font-style: normal;
+}
+
+
+
+* {
+  box-sizing: border-box;
+}
+
+.primero {
+  font-size: 2.8em;
+  font-weight: bold;
+  padding: 4px 10px;
+  border-radius: 200px;
+  border: 0;
+  color: white;
+  background-color: #4B5563
+}
+
+.primero:hover {
+  background-color: #F3F4F6
+}
+
+
+
+button {
+  margin-right: 5px;
+}
+
+#btnlog {
+  border: 0;
+  background-color: transparent;
+}
+
+#dos {
+  font-size: 2.8em;
+  font-weight: bold;
+  padding: 4px 10px;
+  border-radius: 200px;
+  border: 0;
+  color: white;
+  background-color: #F3F4F6
+}
+
+#dos:hover {
+  background-color: #4B5563
+}
+
+#doso:hover {
+  color: #F3F4F6
+}
+
+#doso {
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  font-size: 0.3em;
+  padding: 2px 5px;
+  font-family: 'Aileron';
+  text-decoration: none;
+  font-weight: bold;
+  color: #4B5563
+}
+
+.container {
+  margin: auto;
+}
+
+header {
+  position: absolute;
+}
+
+header a:hover {
+  color: #4B5563;
+}
+
+header a {
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  font-size: 0.3em;
+  padding: 4px 7px;
+  font-family: 'Aileron';
+  text-decoration: none;
+  font-weight: bold;
+  color: #F3F4F6;
+}
+
+
+header {
+  width: 100%;
+  padding-bottom: 4px;
+  background-color: rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(1px);
+
+}
+
+header .logo {
+  margin-left: 0px;
+  margin-right: 0px;
+}
+
+header .container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+
+}
+
+
+header nav {
+  display: flex;
+  flex-direction: row;
+  text-align: center;
+  padding-bottom: 0px;
+}
+
+
+#start {
+  width: 100%;
+  padding-top: 100px;
+  display: flex;
+  text-align: left;
+  height: 90vh;
+  background-image: linear-gradient(0deg,
+      rgba(0, 0, 0, 0.5),
+      rgba(0, 0, 0, 0.5)), url("media/sdd.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center center;
+}
+
+
+#start h1 {
+  position: relative;
+  padding-left: 10px;
+  padding-top: 45px;
+  color: #4B5563;
+  -webkit-text-stroke: 3px #F3F4F6;
+  font-size: 3.5em;
+  font-family: 'Aileron';
+  letter-spacing: -4px;
+  padding-bottom: 0;
+}
+
+#start h2 {
+  position: relative;
+  padding-top: 0;
+  padding-left: 10px;
+  color: #4B5563;
+  font: bold;
+  text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000;
+  -webkit-text-stroke: 1.25px #F3F4F6;
+  font-size: 2.5em;
+  font-family: 'Montserrat', sans-serif
+}
+
+
+body {
+  margin: 0;
+}
+
+h1 {
+  font-size: 3.5em;
+}
+
+h2 {
+  font-size: 2.5em;
+}
+
+p {
+  font-size: 1.5em;
+}
+
+
+
+#hero video {
+  display: flex;
+  position: absolute;
+  left: 40px;
+  top: 0;
+  height: 100%;
+  z-index: -1;
+}
+
+#hero {
+  background-image: linear-gradient(0deg,
+      rgba(0, 0, 0, 0.5),
+      rgba(0, 0, 0, 0.5)), url("media/sdd1.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center center;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  flex-direction: column;
+  height: 110vh;
+}
+
+#hero .titulo {
+  padding-top: 100px;
+  color: #4B5563;
+  -webkit-text-stroke: 1.5px #F3F4F6;
+  font-size: 3em;
+  font-family: 'Aileron';
+  letter-spacing: 0px;
+  padding-bottom: 0;
+}
+
+#hero .subtitulo {
+  color: #F3F4F6;
+  -webkit-text-stroke: 1px #4B5563;
+  font-size: 2.5em;
+  font-family: 'Aileron';
+  letter-spacing: -2px;
+  padding-bottom: 0;
+}
+
+#hero a {
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  font-size: 0.8em;
+  padding: 20px 29px;
+  font-family: 'Aileron';
+  text-decoration: none;
+  font-weight: bold;
+  color: #6B7280  ;
+}
+
+#hero a:hover {
+  color: #4B5563;
+}
+
+#meta {
+  padding-top: 200px;
+  background-color: #6B7280
+}
+
+#meta p {
+  color: black;
+  font-size: 1.1em;
+  font-family: 'Montserrat';
+  background-color: rgba(255, 255, 255, 0.5);
+  backdrop-filter: blur(1px);
+  text-align: justify;
+  padding: 15px;
+  margin: 20px;
+}
+
+#meta .container2 {
+  text-align: center;
+  padding-bottom: 5px;
+}
+
+#meta h3 {
+  padding-bottom: 15px;
+}
+
+#obj {
+  display: flex;
+  position: static;
+  background-color: #6B7280
+}
+
+#obj img {
+  padding-top: 24px;
+}
+
+#obj h1 {
+  color: black;
+  font-size: 1.5em;
+  font-family: 'Montserrat';
+  text-align: justify;
+  padding: 30px;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+#obj p {
+  color: black;
+  font-size: 1.1em;
+  font-family: 'Montserrat';
+  background-color: rgba(255, 255, 255, 0.5);
+  backdrop-filter: blur(1px);
+  text-align: justify;
+  padding: 15px;
+  margin: 20px;
+}
+
+#obj .container {
+  text-align: center;
+  padding-bottom: 5px;
+}
+
+#obj p {
+  text-align: justify;
+}
+
+
+#qsomos {
+  background-image: linear-gradient(0deg,
+      rgba(0, 0, 0, 0.5),
+      rgba(0, 0, 0, 0.5)), url("media/sdd1.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center center;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+#qsomos h2 {
+  padding-top: 80px;
+  padding-left: 0px;
+  color: #4B5563;
+  -webkit-text-stroke: 2px #F3F4F6;
+  font-size: 4.2em;
+  font-family: 'Aileron';
+  letter-spacing: 0px;
+  padding-bottom: 0;
+  text-align: center;
+}
+
+#qsomos p {
+  padding: 10px;
+  color: black;
+  font-size: 1.1em;
+  font-family: 'Montserrat';
+  background-color: rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(1px);
+  text-align: justify;
+}
+
+#qsomos .container {
+  padding: 10px 12px;
+  display: flex;
+  grid-template-columns: auto auto;
+  /* Crea dos columnas de tamaño automático */
+  align-items: center;
+  /* Alinea verticalmente los elementos al centro */
+  column-gap: 10px;
+  /* Añade espacio entre la imagen y el texto */
+}
+
+
+
+#contactanos {
+  background-image: linear-gradient(0deg,
+      rgba(0, 0, 0, 0.5),
+      rgba(0, 0, 0, 0.5)), url("media/sdd1.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center center;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+#contactanos h1 {
+  color: #4B5563;
+  -webkit-text-stroke: 1.5px #F3F4F6;
+  font-size: 4.2em;
+  font-family: 'Aileron';
+  letter-spacing: 0px;
+  padding-bottom: 0;
+  text-align: center;
+}
+
+#contactanos h2 {
+  font-weight: bold;
+  padding: 20px;
+  color: #4B5563;
+  -webkit-text-stroke: 0.5px #F3F4F6;
+  font-size: 1.8em;
+  font-family: 'Montserrat';
+  background-color: #6B7280;
+  backdrop-filter: blur(1px);
+  letter-spacing: 0px;
+  text-align: left;
+}
+
+#contactanos h4 {
+  padding-bottom: 200px;
+}
+
+
+@media (min-width: 1023px) {
+
+  .primero {
+    font-size: 3em;
+    font-weight: bold;
+    padding: 2px 5px;
+    border-radius: 200px;
+    border: 0;
+    color: white;
+    background-color: #4B5563
+  }
+
+  .primero:hover {
+    background-color: #F3F4F6;
+  }
+
+
+
+  button {
+    margin-right: 20px;
+  }
+
+  #btnlog {
+    border: 0;
+    background-color: transparent;
+  }
+
+  #dos {
+    font-size: 3em;
+    font-weight: bold;
+    padding: 5px 5px;
+    border-radius: 200px;
+    border: 0;
+    color: white;
+    background-color: #F3F4F6;
+  }
+
+  #dos:hover {
+    background-color: #4B5563;
+  }
+
+  #doso:hover {
+    color: #F3F4F6;
+  }
+
+  #doso {
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    font-size: 0.5em;
+    padding: 10px 12px;
+    font-family: 'Aileron';
+    text-decoration: none;
+    font-weight: bold;
+    color: #4B5563;
+  }
+
+  .container {
+    margin: auto;
+  }
+
+  header {
+    width: 100%;
+    position: absolute;
+  }
+
+  header a:hover {
+    color: #4B5563;
+  }
+
+  header a {
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    font-size: 0.5em;
+    padding: 10px 12px;
+    font-family: 'Aileron';
+    text-decoration: none;
+    font-weight: bold;
+    color: #F3F4F6;
+  }
+
+
+  header {
+    padding-bottom: 1px;
+    background-color: rgba(255, 255, 255, 0.5);
+    backdrop-filter: blur(1px);
+
+  }
+
+  header .logo {
+    margin-left: 50px;
+    margin-right: 0px;
+    padding: 10px 10px;
+  }
+
+  header .container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+
+
+  }
+
+  .separador {
+    padding-right: auto;
+  }
+
+
+  header nav {
+    display: flex;
+    flex-direction: row;
+    text-align: center;
+    padding-bottom: 0px;
+  }
+
+  #start {
+    width: 100%;
+    padding-top: 100px;
+    display: flex;
+    text-align: left;
+    height: 100vh;
+    background-image: linear-gradient(0deg,
+        rgba(0, 0, 0, 0.5),
+        rgba(0, 0, 0, 0.5)), url("media/sdd.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+  }
+
+  #start h1 {
+    position: relative;
+    padding-left: 75px;
+    color: #F3F4F6;
+    -webkit-text-stroke: 3px #4B5563;
+    font-size: 6em;
+    font-family: 'Aileron';
+    letter-spacing: -5px;
+    padding-bottom: 0;
+  }
+
+  #start h2 {
+    position: relative;
+    padding-top: 0;
+    padding-left: 75px;
+    color: #4B5563;
+    font: bold;
+    text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000;
+    -webkit-text-stroke: 1.25px #F3F4F6;
+    font-size: 3em;
+    font-family: 'Montserrat', sans-serif
+  }
+
+
+  body {
+    margin: 0;
+  }
+
+  h1 {
+    font-size: 3.5em;
+  }
+
+  h2 {
+    font-size: 2.5em;
+  }
+
+  p {
+    font-size: 1.5em;
+  }
+
+
+  #hero {
+    background-image: linear-gradient(0deg,
+        rgba(0, 0, 0, 0.5),
+        rgba(0, 0, 0, 0.5)), url("media/sdd1.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    height: 110vh;
+  }
+
+  #hero .titulo {
+    padding-top: 100px;
+    color: #4B5563;
+    -webkit-text-stroke: 2px #F3F4F6;
+    font-size: 4em;
+    font-family: 'Aileron';
+    letter-spacing: 0px;
+    padding-bottom: 0;
+  }
+
+  #hero .subtitulo {
+    color: #F3F4F6;
+    -webkit-text-stroke: 1px #4B5563;
+    font-size: 3em;
+    font-family: 'Aileron';
+    letter-spacing: -2px;
+    padding-bottom: 0;
+  }
+
+  #hero a {
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    font-size: 0.8em;
+    padding: 25px 29px;
+    font-family: 'Aileron';
+    text-decoration: none;
+    font-weight: bold;
+    color: #F3F4F6;
+  }
+
+  #hero a:hover {
+    color: #4B5563;
+  }
+
+
+
+  #meta {
+    padding-top: 200px;
+    background-color: #6B7280
+  }
+
+  #meta p {
+    color: black;
+    font-size: 1.4em;
+    font-family: 'Montserrat';
+    background-color: rgba(255, 255, 255, 0.5);
+    backdrop-filter: blur(1px);
+    text-align: justify;
+    padding: 15px;
+    margin: 20px;
+  }
+
+  #meta .container {
+    text-align: center;
+    padding-bottom: 5px;
+  }
+
+  #meta h3 {
+    padding-bottom: 15px;
+  }
+
+  #meta .container2 {
+    padding: 10px 12px;
+    display: flex;
+    grid-template-columns: auto auto;
+    align-items: center;
+    column-gap: 0px;
+  }
+
+  #obj {
+    display: flex;
+    position: static;
+    background-color: #6B7280
+  }
+
+  #obj .container {
+    padding: 10px 12px;
+    display: flex;
+    grid-template-columns: auto auto;
+    /* Crea dos columnas de tamaño automático */
+    align-items: center;
+    /* Alinea verticalmente los elementos al centro */
+    column-gap: 0px;
+    /* Añade espacio entre la imagen y el texto */
+  }
+
+  #obj img {
+    padding-top: 24px;
+  }
+
+  #obj h1 {
+    color: black;
+    font-size: 1.5em;
+    font-family: 'Montserrat';
+    text-align: justify;
+    padding: 30px;
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+
+  #obj p {
+    color: black;
+    font-size: 1.1em;
+    font-family: 'Montserrat';
+    background-color: rgba(255, 255, 255, 0.5);
+    backdrop-filter: blur(1px);
+    text-align: justify;
+    padding: 15px;
+    margin: 20px;
+  }
+
+  #obj .container {
+    text-align: center;
+    padding-bottom: 5px;
+  }
+
+  #obj p {
+    text-align: justify;
+  }
+
+
+
+  #qsomos {
+    background-image: linear-gradient(0deg,
+        rgba(0, 0, 0, 0.5),
+        rgba(0, 0, 0, 0.5)), url("media/sdd1.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+  }
+
+  #qsomos h2 {
+    padding-left: 45px;
+    color: #F3F4F6;
+    -webkit-text-stroke: 3px #4B5563;
+    font-size: 6em;
+    font-family: 'Aileron';
+    letter-spacing: -5px;
+    padding-bottom: 0;
+    text-align: center;
+  }
+
+  #qsomos p {
+    padding: 10px;
+    color: black;
+    font-size: 1.5em;
+    font-family: 'Montserrat';
+    padding-bottom: 0;
+    background-color: rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(1px);
+    text-align: justify;
+  }
+
+  #qsomos .container {
+    padding: 10px 12px;
+    display: flex;
+    grid-template-columns: auto auto;
+    /* Crea dos columnas de tamaño automático */
+    align-items: center;
+    /* Alinea verticalmente los elementos al centro */
+    column-gap: 10px;
+    /* Añade espacio entre la imagen y el texto */
+  }
+
+  #contactanos {
+    background-image: linear-gradient(0deg,
+        rgba(0, 0, 0, 0.5),
+        rgba(0, 0, 0, 0.5)), url("media/sdd1.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+  }
+
+  #contactanos h1 {
+    color: #F3F4F6;
+    -webkit-text-stroke: 3px #4B5563;
+    font-size: 6em;
+    font-family: 'Aileron';
+    letter-spacing: -5px;
+    padding-bottom: 0;
+    text-align: center;
+  }
+
+  #contactanos h2 {
+    font-weight: bold;
+
+    color: #4B5563;
+    -webkit-text-stroke: 2px #F3F4F6;
+    font-size: 3em;
+    font-family: 'Montserrat';
+    background-color: #4B5563;
+    backdrop-filter: blur(1px);
+    letter-spacing: -5px;
+    text-align: justify;
+  }
+
+  #contactanos h4 {
+    padding-bottom: 300px;
+  }
+}
