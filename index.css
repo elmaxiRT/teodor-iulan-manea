@@ -762,7 +762,7 @@ p {
     background-position: center center;
     display: flex;
     flex-direction: column;
-    height: 100vh;
+    height: 140vh;
   }
 
   #contactanos h1 {
@@ -771,13 +771,15 @@ p {
     font-size: 6em;
     font-family: 'Aileron';
     letter-spacing: -5px;
-    padding-bottom: 0;
+    padding-bottom: -10px;
+    padding-top: 0;
+
     text-align: center;
   }
 
   #contactanos h2 {
     font-weight: bold;
-
+    padding-bottom: -10px;
     color: #4B5563;
     -webkit-text-stroke: 2px #F3F4F6;
     font-size: 3em;
@@ -787,6 +789,7 @@ p {
     letter-spacing: -5px;
     text-align: justify;
   }
+
 
   #contactanos h4 {
     padding-bottom: 300px;
